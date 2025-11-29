@@ -1,0 +1,102 @@
+/* Общий стиль */
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: #fff7f8;
+    color: #5a4a4a;
+}
+
+/* Шапка */
+header {
+    background: #ffe5eb;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+    color: #d47a8c;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #a05f6a;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #d47a8c;
+}
+
+/* Hero секция */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: #ffeef3;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    color: #cc6d83;
+}
+
+/* Разделы */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.about p {
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Меню */
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.card {
+    background: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+.card h3 {
+    margin-top: 15px;
+    font-size: 22px;
+    color: #d16378;
+}
+
+/* Подвал */
+footer {
+    background: #ffe5eb;
+    padding: 20px;
+    text-align: center;
+    color: #8e5e68;
+    font-size: 14px;
+    margin-top: 40px;
+}
